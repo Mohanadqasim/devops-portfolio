@@ -1,6 +1,21 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth dark">
+
 <head>
+
+    <!-- Google Tag Manager -->
+    <script>
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-PG828DRD');
+    </script>
+    <!-- End Google Tag Manager -->
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DevOps & Cloud Engineer Portfolio</title>
@@ -39,143 +54,187 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
     <style>
         body {
             font-family: 'Inter', sans-serif;
             background-color: #0b0f19;
             color: #f3f4f6;
         }
+
         .code-font {
             font-family: 'Fira Code', monospace;
         }
+
         .glow-cyan {
             box-shadow: 0 0 25px -5px rgba(6, 182, 212, 0.3);
         }
+
         .glow-card:hover {
             box-shadow: 0 10px 30px -10px rgba(56, 189, 248, 0.2);
             border-color: rgba(56, 189, 248, 0.4);
         }
+
         ::-webkit-scrollbar {
             width: 8px;
         }
+
         ::-webkit-scrollbar-track {
             background: #0b0f19;
         }
+
         ::-webkit-scrollbar-thumb {
             background: #1f2937;
             border-radius: 4px;
         }
+
         ::-webkit-scrollbar-thumb:hover {
             background: #374151;
         }
     </style>
 </head>
-<body class="bg-darkbg text-gray-200 antialiased min-h-screen flex flex-col justify-between selection:bg-brand-500 selection:text-white">
+
+<body
+    class="bg-darkbg text-gray-200 antialiased min-h-screen flex flex-col justify-between selection:bg-brand-500 selection:text-white">
+
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PG828DRD" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
 
     <!-- // HEADER / NAVIGATION BAR -->
     <header class="fixed top-0 left-0 w-full z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800/80">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex items-center justify-between h-16">
-        
-        <!-- Brand / Name Link (Resets URL cleanly to top) -->
-        <a href="#" class="text-cyan-400 font-mono font-bold text-lg hover:text-cyan-300 transition-colors flex items-center gap-2">
-            <span class="text-slate-500">&gt;</span> Mohanad Qasim <span class="animate-pulse">_</span>
-        </a>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
 
-        <!-- Desktop Navigation Links -->
-        <nav class="hidden md:flex items-center space-x-6 text-xs font-mono">
-            <a href="#about" class="text-slate-300 hover:text-cyan-400 transition-colors flex items-center gap-1.5">
-            <i class="fa-solid fa-user text-slate-400"></i> About
-            </a>
-            <a href="#certifications" class="text-slate-300 hover:text-cyan-400 transition-colors flex items-center gap-1.5">
-            <i class="fa-solid fa-award text-amber-400"></i> Certifications
-            </a>
-            <a href="#skills" class="text-slate-300 hover:text-cyan-400 transition-colors flex items-center gap-1.5">
-            <i class="fa-solid fa-microchip text-slate-400"></i> Skills Matrix
-            </a>
-            <a href="#projects" class="text-slate-300 hover:text-cyan-400 transition-colors flex items-center gap-1.5">
-            <i class="fa-solid fa-diagram-project text-slate-400"></i> CI/CD Projects
-            </a>
-            <a href="/Mohanad-Qasim-CV.pdf"
-            download="Mohanad-Qasim-DevOps-CV.pdf"
-            type="application/pdf"
-            aria-label="Download Mohanad Qasim Resume"
-            class="text-slate-300 hover:text-cyan-400 transition-colors flex items-center gap-1.5">
+                <!-- Brand / Name Link (Resets URL cleanly to top) -->
+                <a href="#"
+                    class="text-cyan-400 font-mono font-bold text-lg hover:text-cyan-300 transition-colors flex items-center gap-2">
+                    <span class="text-slate-500">&gt;</span> Mohanad Qasim <span class="animate-pulse">_</span>
+                </a>
 
-                <i class="fa-solid fa-file-pdf text-red-400"></i>
-                Resume
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center space-x-6 text-xs font-mono">
+                    <a href="#about"
+                        class="text-slate-300 hover:text-cyan-400 transition-colors flex items-center gap-1.5">
+                        <i class="fa-solid fa-user text-slate-400"></i> About
+                    </a>
+                    <a href="#certifications"
+                        class="text-slate-300 hover:text-cyan-400 transition-colors flex items-center gap-1.5">
+                        <i class="fa-solid fa-award text-amber-400"></i> Certifications
+                    </a>
+                    <a href="#skills"
+                        class="text-slate-300 hover:text-cyan-400 transition-colors flex items-center gap-1.5">
+                        <i class="fa-solid fa-microchip text-slate-400"></i> Skills Matrix
+                    </a>
+                    <a href="#projects"
+                        class="text-slate-300 hover:text-cyan-400 transition-colors flex items-center gap-1.5">
+                        <i class="fa-solid fa-diagram-project text-slate-400"></i> CI/CD Projects
+                    </a>
+                    <a href="/Mohanad-Qasim-CV.pdf" download="Mohanad-Qasim-DevOps-CV.pdf" type="application/pdf"
+                        aria-label="Download Mohanad Qasim Resume"
+                        class="text-slate-300 hover:text-cyan-400 transition-colors flex items-center gap-1.5">
 
-                <i class="fa-solid fa-download text-[10px] ml-1"></i>
-            </a>
+                        <i class="fa-solid fa-file-pdf text-red-400"></i>
+                        Resume
 
-            <!-- AWS Architecture Button -->
-            <a href="#aws-guide" class="text-amber-400 border border-amber-500/30 bg-amber-500/10 hover:bg-amber-500/20 px-3 py-1.5 rounded-lg transition-all flex items-center gap-2">
-            <i class="fa-brands fa-aws text-amber-500 text-sm"></i> AWS Architecture Specs
-            </a>
+                        <i class="fa-solid fa-download text-[10px] ml-1"></i>
+                    </a>
 
-            <!-- Contact Button -->
-            <a href="#contact" class="bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold px-4 py-2 rounded-lg transition-all shadow-lg shadow-cyan-500/20">
-            Contact Me
-            </a>            
-        </nav>
+                    <!-- AWS Architecture Button -->
+                    <a href="#aws-guide"
+                        class="text-amber-400 border border-amber-500/30 bg-amber-500/10 hover:bg-amber-500/20 px-3 py-1.5 rounded-lg transition-all flex items-center gap-2">
+                        <i class="fa-brands fa-aws text-amber-500 text-sm"></i> AWS Architecture Specs
+                    </a>
 
+                    <!-- Contact Button -->
+                    <a href="#contact"
+                        class="bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold px-4 py-2 rounded-lg transition-all shadow-lg shadow-cyan-500/20">
+                        Contact Me
+                    </a>
+                </nav>
+
+            </div>
         </div>
-    </div>
     </header>
 
     <main class="flex-grow">
         <!-- Hero Section -->
         <section id="hero" class="relative py-20 lg:py-28 overflow-hidden border-b border-gray-800/60">
-            <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-brand-500/10 rounded-full blur-3xl pointer-events-none"></div>
-            <div class="absolute top-1/3 right-10 w-72 h-72 bg-brand-accent/10 rounded-full blur-3xl pointer-events-none"></div>
+            <div
+                class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-brand-500/10 rounded-full blur-3xl pointer-events-none">
+            </div>
+            <div
+                class="absolute top-1/3 right-10 w-72 h-72 bg-brand-accent/10 rounded-full blur-3xl pointer-events-none">
+            </div>
 
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                    
+
                     <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
-                        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-brand-500/30 bg-brand-500/10 text-brand-400 text-xs font-mono">
+                        <div
+                            class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-brand-500/30 bg-brand-500/10 text-brand-400 text-xs font-mono">
                             <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
                             <span>AWS EC2 Ready • CI/CD Automated</span>
                         </div>
-                        
-                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-tight">
+
+                        <h1
+                            class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-tight">
                             DevOps Engineer<br class="hidden sm:inline">
-                            <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 via-brand-500 to-indigo-400">
+                            <span
+                                class="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 via-brand-500 to-indigo-400">
                                 AWS Certified
                             </span>
                         </h1>
-                        
+
                         <p class="text-gray-400 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 font-normal">
-                            Certified Cloud & DevOps Engineer with hands-on experience in AWS, Terraform, Docker, Kubernetes, and CI/CD automation through practical deployment labs. Passionate about infrastructure as code, cloud technologies, and automating deployment workflows.
+                            Certified Cloud & DevOps Engineer with hands-on experience in AWS, Terraform, Docker,
+                            Kubernetes, and CI/CD automation through practical deployment labs. Passionate about
+                            infrastructure as code, cloud technologies, and automating deployment workflows.
                         </p>
 
                         <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-4">
-                            <a href="#projects" class="px-6 py-3 rounded-lg bg-gradient-to-r from-brand-500 to-brand-600 hover:from-brand-400 hover:to-brand-500 text-white font-medium shadow-lg shadow-brand-500/25 transition flex items-center gap-2">
+                            <a href="#projects"
+                                class="px-6 py-3 rounded-lg bg-gradient-to-r from-brand-500 to-brand-600 hover:from-brand-400 hover:to-brand-500 text-white font-medium shadow-lg shadow-brand-500/25 transition flex items-center gap-2">
                                 <i class="fa-solid fa-cubes"></i> View CI/CD Projects
                             </a>
-                            <a href="#aws-guide" class="px-6 py-3 rounded-lg bg-cardbg hover:bg-gray-800 text-gray-300 font-medium border border-gray-700 transition flex items-center gap-2">
+                            <a href="#aws-guide"
+                                class="px-6 py-3 rounded-lg bg-cardbg hover:bg-gray-800 text-gray-300 font-medium border border-gray-700 transition flex items-center gap-2">
                                 <i class="fa-brands fa-aws text-brand-aws"></i> AWS Deployment Specs
                             </a>
                         </div>
 
-                        <div class="pt-6 border-t border-gray-800/80 flex flex-wrap items-center justify-center lg:justify-start gap-4 text-gray-400 text-xs code-font">
-                            <span class="flex items-center gap-1.5"><i class="fa-brands fa-aws text-brand-aws text-sm"></i> AWS EC2</span>
+                        <div
+                            class="pt-6 border-t border-gray-800/80 flex flex-wrap items-center justify-center lg:justify-start gap-4 text-gray-400 text-xs code-font">
+                            <span class="flex items-center gap-1.5"><i
+                                    class="fa-brands fa-aws text-brand-aws text-sm"></i> AWS EC2</span>
                             <span class="text-gray-700">•</span>
-                            <span class="flex items-center gap-1.5"><i class="fa-brands fa-docker text-blue-400 text-sm"></i> Docker</span>
+                            <span class="flex items-center gap-1.5"><i
+                                    class="fa-brands fa-docker text-blue-400 text-sm"></i> Docker</span>
                             <span class="text-gray-700">•</span>
-                            <span class="flex items-center gap-1.5"><i class="fa-solid fa-cubes text-purple-400 text-sm"></i> Terraform</span>
+                            <span class="flex items-center gap-1.5"><i
+                                    class="fa-solid fa-cubes text-purple-400 text-sm"></i> Terraform</span>
                             <span class="text-gray-700">•</span>
-                            <span class="flex items-center gap-1.5"><i class="fa-solid fa-diagram-project text-amber-500 text-sm"></i> AWS CodePipeline</span>
+                            <span class="flex items-center gap-1.5"><i
+                                    class="fa-solid fa-diagram-project text-amber-500 text-sm"></i> AWS
+                                CodePipeline</span>
                             <span class="text-gray-700">•</span>
-                            <span class="flex items-center gap-1.5"><i class="fa-brands fa-js text-yellow-400 text-sm"></i> HTML/CSS/JS</span>
+                            <span class="flex items-center gap-1.5"><i
+                                    class="fa-brands fa-js text-yellow-400 text-sm"></i> HTML/CSS/JS</span>
                         </div>
                     </div>
 
                     <!-- Right Hero Terminal Block -->
                     <div class="lg:col-span-5">
-                        <div class="bg-cardbg rounded-xl border border-cardborder shadow-2xl overflow-hidden font-mono text-xs text-gray-300 glow-cyan">
-                            <div class="bg-gray-900/90 px-4 py-3 border-b border-cardborder flex items-center justify-between">
+                        <div
+                            class="bg-cardbg rounded-xl border border-cardborder shadow-2xl overflow-hidden font-mono text-xs text-gray-300 glow-cyan">
+                            <div
+                                class="bg-gray-900/90 px-4 py-3 border-b border-cardborder flex items-center justify-between">
                                 <div class="flex items-center space-x-2">
                                     <span class="w-3 h-3 rounded-full bg-red-500 inline-block"></span>
                                     <span class="w-3 h-3 rounded-full bg-yellow-500 inline-block"></span>
@@ -186,7 +245,8 @@
                             </div>
                             <div class="p-5 space-y-3 bg-slate-950/90 leading-relaxed overflow-x-auto">
                                 <div>
-                                    <span class="text-emerald-400">ec2-user@portfolio</span>:<span class="text-brand-400">~</span>$ git status
+                                    <span class="text-emerald-400">ec2-user@portfolio</span>:<span
+                                        class="text-brand-400">~</span>$ git status
                                 </div>
                                 <div class="text-gray-400">
                                     On branch main<br>
@@ -194,14 +254,17 @@
                                     <span class="text-emerald-400">nothing to commit, working tree clean</span>
                                 </div>
                                 <div>
-                                    <span class="text-emerald-400">ec2-user@portfolio</span>:<span class="text-brand-400">~</span>$ systemctl status nginx
+                                    <span class="text-emerald-400">ec2-user@portfolio</span>:<span
+                                        class="text-brand-400">~</span>$ systemctl status nginx
                                 </div>
                                 <div class="text-gray-400">
                                     ● nginx.service - Nginx Web Server<br>
-                                    &nbsp;&nbsp; Active: <span class="text-emerald-400 font-bold">active (running)</span>
+                                    &nbsp;&nbsp; Active: <span class="text-emerald-400 font-bold">active
+                                        (running)</span>
                                 </div>
                                 <div class="pt-2 flex items-center text-emerald-400">
-                                    <span>ec2-user@portfolio</span>:<span class="text-brand-400">~</span>$&nbsp;<span class="animate-pulse">|</span>
+                                    <span>ec2-user@portfolio</span>:<span class="text-brand-400">~</span>$&nbsp;<span
+                                        class="animate-pulse">|</span>
                                 </div>
                             </div>
                         </div>
@@ -215,888 +278,1033 @@
         <!-- 1. ABOUT ME & VISION SECTION               -->
         <!-- ========================================== -->
         <section id="about" class="py-20 border-t border-slate-800/80 bg-slate-950/40">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            
-            <!-- Section Header -->
-            <div class="text-center max-w-3xl mx-auto mb-16">
-            <span class="text-cyan-400 text-xs font-mono tracking-widest uppercase">// INTRODUCTION</span>
-            <h2 class="text-3xl font-bold text-white mt-2">About Me & Vision</h2>
-            <p class="text-slate-400 text-sm leading-relaxed mt-4">
-                Backed by an electrical engineering background and a strong suite of 5 cloud certifications, I bridge complex infrastructure support with modern DevOps automation. My focus centers on building resilient cloud environments, implementing Infrastructure as Code with Terraform, and delivering seamless AWS-native CI/CD pipelines through hands-on deployment labs.
-            </p>
-            </div>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-            <!-- 3 Core Pillars Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-            
-            <!-- Card 01 -->
-            <div class="bg-slate-900/60 border border-slate-800 hover:border-cyan-500/40 rounded-2xl p-6 transition-all duration-300">
-                <span class="text-cyan-400 text-xs font-mono">01 / ARCHITECTURE</span>
-                <h3 class="text-xl font-bold text-white mt-2">AWS & Cloud Infrastructure</h3>
-                <p class="text-slate-400 text-xs leading-relaxed mt-3">
-                Designing secure, scalable AWS environments using EC2, S3, IAM, and custom automated VPC networks with Terraform.
-                </p>
-            </div>
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-cyan-400 text-xs font-mono tracking-widest uppercase">// INTRODUCTION</span>
+                    <h2 class="text-3xl font-bold text-white mt-2">About Me & Vision</h2>
+                    <p class="text-slate-400 text-sm leading-relaxed mt-4">
+                        Backed by an electrical engineering background and a strong suite of 5 cloud certifications, I
+                        bridge complex infrastructure support with modern DevOps automation. My focus centers on
+                        building resilient cloud environments, implementing Infrastructure as Code with Terraform, and
+                        delivering seamless AWS-native CI/CD pipelines through hands-on deployment labs.
+                    </p>
+                </div>
 
-            <!-- Card 02 -->
-            <div class="bg-slate-900/60 border border-slate-800 hover:border-cyan-500/40 rounded-2xl p-6 transition-all duration-300">
-                <span class="text-cyan-400 text-xs font-mono">02 / AUTOMATION</span>
-                <h3 class="text-xl font-bold text-white mt-2">CI/CD & Containerization</h3>
-                <p class="text-slate-400 text-xs leading-relaxed mt-3">
-                Building AWS-native pipelines (CodeCommit → CodePipeline → CodeBuild) to build, test, and auto-deploy containerized applications with Docker and Amazon ECR.
-                </p>
-            </div>
+                <!-- 3 Core Pillars Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
 
-            <!-- Card 03 -->
-            <div class="bg-slate-900/60 border border-slate-800 hover:border-cyan-500/40 rounded-2xl p-6 transition-all duration-300">
-                <span class="text-cyan-400 text-xs font-mono">03 / PROACTIVE OPS</span>
-                <h3 class="text-xl font-bold text-white mt-2">Root Cause & Infrastructure</h3>
-                <p class="text-slate-400 text-xs leading-relaxed mt-3">
-                Combining deep technical troubleshooting experience with Amazon CloudWatch monitoring, automated health checks, and log analysis.
-                </p>
-            </div>
+                    <!-- Card 01 -->
+                    <div
+                        class="bg-slate-900/60 border border-slate-800 hover:border-cyan-500/40 rounded-2xl p-6 transition-all duration-300">
+                        <span class="text-cyan-400 text-xs font-mono">01 / ARCHITECTURE</span>
+                        <h3 class="text-xl font-bold text-white mt-2">AWS & Cloud Infrastructure</h3>
+                        <p class="text-slate-400 text-xs leading-relaxed mt-3">
+                            Designing secure, scalable AWS environments using EC2, S3, IAM, and custom automated VPC
+                            networks with Terraform.
+                        </p>
+                    </div>
 
+                    <!-- Card 02 -->
+                    <div
+                        class="bg-slate-900/60 border border-slate-800 hover:border-cyan-500/40 rounded-2xl p-6 transition-all duration-300">
+                        <span class="text-cyan-400 text-xs font-mono">02 / AUTOMATION</span>
+                        <h3 class="text-xl font-bold text-white mt-2">CI/CD & Containerization</h3>
+                        <p class="text-slate-400 text-xs leading-relaxed mt-3">
+                            Building AWS-native pipelines (CodeCommit → CodePipeline → CodeBuild) to build, test, and
+                            auto-deploy containerized applications with Docker and Amazon ECR.
+                        </p>
+                    </div>
+
+                    <!-- Card 03 -->
+                    <div
+                        class="bg-slate-900/60 border border-slate-800 hover:border-cyan-500/40 rounded-2xl p-6 transition-all duration-300">
+                        <span class="text-cyan-400 text-xs font-mono">03 / PROACTIVE OPS</span>
+                        <h3 class="text-xl font-bold text-white mt-2">Root Cause & Infrastructure</h3>
+                        <p class="text-slate-400 text-xs leading-relaxed mt-3">
+                            Combining deep technical troubleshooting experience with Amazon CloudWatch monitoring,
+                            automated health checks, and log analysis.
+                        </p>
+                    </div>
+
+                </div>
             </div>
-        </div>
         </section>
 
         <!-- ========================================== -->
         <!-- 2. CERTIFICATIONS SECTION (SORTED)         -->
         <!-- ========================================== -->
         <section id="certifications" class="py-20 border-t border-slate-800/80 bg-slate-950/80">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            
-            <!-- Section Header -->
-            <div class="text-center max-w-3xl mx-auto mb-16">
-            <span class="text-amber-400 text-xs font-mono tracking-widest uppercase">// VERIFIED CREDENTIALS</span>
-            <h2 class="text-3xl font-bold text-white mt-2">Certifications & Validations</h2>
-            <p class="text-slate-400 text-sm mt-2">Official certifications ordered by expertise level (Foundational → Associate)</p>
-            </div>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-amber-400 text-xs font-mono tracking-widest uppercase">// VERIFIED
+                        CREDENTIALS</span>
+                    <h2 class="text-3xl font-bold text-white mt-2">Certifications & Validations</h2>
+                    <p class="text-slate-400 text-sm mt-2">Official certifications ordered by expertise level
+                        (Foundational → Associate)</p>
+                </div>
 
-            <!-- 1. Foundational: AWS Certified Cloud Practitioner -->
-            <div class="bg-slate-900/80 border border-slate-800 hover:border-amber-500/50 rounded-2xl p-6 transition-all duration-300 flex flex-col justify-between group">
-                <div>
-                <div class="flex items-center justify-between mb-4">
-                    <span class="px-2.5 py-1 rounded-full bg-slate-800 border border-slate-700 text-slate-300 text-[10px] font-mono uppercase">Foundational Level</span>
-                    <i class="fa-brands fa-aws text-amber-400 text-2xl"></i>
-                </div>
-                <h3 class="text-lg font-bold text-white group-hover:text-amber-400 transition-colors">
-                    AWS Certified Cloud Practitioner
-                </h3>
-                <p class="text-slate-400 text-xs mt-2">
-                    Validates overall understanding of AWS Cloud platform, basic security, architectural principles, and cloud economics.
-                </p>
-                </div>
-                <div class="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between">
-                <span class="text-xs font-mono text-slate-500">AWS Credential</span>
-                <a href="https://www.credly.com/badges/a4667cbd-5928-409b-9256-2c3fd6c3c59f/" target="_blank" class="text-xs font-mono text-amber-400 hover:underline flex items-center gap-1">
-                    <span>Verify Badge</span>
-                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
-                </a>
-                </div>
-            </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 
-            <!-- 2. Foundational: OCI Foundations Associate -->
-            <div class="bg-slate-900/80 border border-slate-800 hover:border-red-500/50 rounded-2xl p-6 transition-all duration-300 flex flex-col justify-between group">
-                <div>
-                <div class="flex items-center justify-between mb-4">
-                    <span class="px-2.5 py-1 rounded-full bg-slate-800 border border-slate-700 text-slate-300 text-[10px] font-mono uppercase">Foundational Level</span>
-                    <i class="fa-solid fa-cloud text-red-400 text-xl"></i>
-                </div>
-                <h3 class="text-lg font-bold text-white group-hover:text-red-400 transition-colors">
-                    Oracle Cloud Infrastructure Foundations Associate
-                </h3>
-                <p class="text-slate-400 text-xs mt-2">
-                    Validates foundational knowledge of Oracle Cloud Infrastructure core services, IAM, security, and cloud concepts.
-                </p>
-                </div>
-                <div class="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between">
-                <span class="text-xs font-mono text-slate-500">OCI Credential</span>
-                <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=F8DFA3F247F0432C98ADE6981A58BB7E6E0793E27984EDBEB0E3E5A9074AA914" target="_blank" class="text-xs font-mono text-red-400 hover:underline flex items-center gap-1">
-                    <span>Verify Badge</span>
-                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
-                </a>
-                </div>
-            </div>
-
-            <!-- Microsoft Certified: Azure Fundamentals (AZ-900) -->
-            <div class="bg-slate-900/80 border border-slate-800 hover:border-blue-500/50 rounded-2xl p-6 transition-all duration-300 flex flex-col justify-between group">
-                <div>
-                    <div class="flex items-center justify-between mb-4">
-                        <span class="px-2.5 py-1 rounded-full bg-slate-800 border border-slate-700 text-slate-300 text-[10px] font-mono uppercase">
-                            Foundational Level
-                        </span>
-                        <i class="fa-brands fa-microsoft text-blue-400 text-2xl"></i>
+                    <!-- 1. Foundational: AWS Certified Cloud Practitioner -->
+                    <div
+                        class="bg-slate-900/80 border border-slate-800 hover:border-amber-500/50 rounded-2xl p-6 transition-all duration-300 flex flex-col justify-between group">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span
+                                    class="px-2.5 py-1 rounded-full bg-slate-800 border border-slate-700 text-slate-300 text-[10px] font-mono uppercase">Foundational
+                                    Level</span>
+                                <i class="fa-brands fa-aws text-amber-400 text-2xl"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-white group-hover:text-amber-400 transition-colors">
+                                AWS Certified Cloud Practitioner
+                            </h3>
+                            <p class="text-slate-400 text-xs mt-2">
+                                Validates overall understanding of AWS Cloud platform, basic security, architectural
+                                principles, and cloud economics.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between">
+                            <span class="text-xs font-mono text-slate-500">AWS Credential</span>
+                            <a href="https://www.credly.com/badges/a4667cbd-5928-409b-9256-2c3fd6c3c59f/"
+                                target="_blank"
+                                class="text-xs font-mono text-amber-400 hover:underline flex items-center gap-1">
+                                <span>Verify Badge</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                            </a>
+                        </div>
                     </div>
 
-                    <h3 class="text-lg font-bold text-white group-hover:text-blue-400 transition-colors">
-                        Microsoft Certified: Azure Fundamentals
-                    </h3>
+                    <!-- 2. Foundational: OCI Foundations Associate -->
+                    <div
+                        class="bg-slate-900/80 border border-slate-800 hover:border-red-500/50 rounded-2xl p-6 transition-all duration-300 flex flex-col justify-between group">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span
+                                    class="px-2.5 py-1 rounded-full bg-slate-800 border border-slate-700 text-slate-300 text-[10px] font-mono uppercase">Foundational
+                                    Level</span>
+                                <i class="fa-solid fa-cloud text-red-400 text-xl"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-white group-hover:text-red-400 transition-colors">
+                                Oracle Cloud Infrastructure Foundations Associate
+                            </h3>
+                            <p class="text-slate-400 text-xs mt-2">
+                                Validates foundational knowledge of Oracle Cloud Infrastructure core services, IAM,
+                                security, and cloud concepts.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between">
+                            <span class="text-xs font-mono text-slate-500">OCI Credential</span>
+                            <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=F8DFA3F247F0432C98ADE6981A58BB7E6E0793E27984EDBEB0E3E5A9074AA914"
+                                target="_blank"
+                                class="text-xs font-mono text-red-400 hover:underline flex items-center gap-1">
+                                <span>Verify Badge</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                            </a>
+                        </div>
+                    </div>
 
-                    <p class="text-slate-400 text-xs mt-2">
-                        Validates foundational knowledge of Microsoft Azure cloud services,
-                        architecture, security, governance, and cloud management.
-                    </p>
-                </div>
+                    <!-- Microsoft Certified: Azure Fundamentals (AZ-900) -->
+                    <div
+                        class="bg-slate-900/80 border border-slate-800 hover:border-blue-500/50 rounded-2xl p-6 transition-all duration-300 flex flex-col justify-between group">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span
+                                    class="px-2.5 py-1 rounded-full bg-slate-800 border border-slate-700 text-slate-300 text-[10px] font-mono uppercase">
+                                    Foundational Level
+                                </span>
+                                <i class="fa-brands fa-microsoft text-blue-400 text-2xl"></i>
+                            </div>
 
-                <div class="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between">
-                    <span class="text-xs font-mono text-slate-500">
-                        Microsoft Credential · AZ-900
-                    </span>
+                            <h3 class="text-lg font-bold text-white group-hover:text-blue-400 transition-colors">
+                                Microsoft Certified: Azure Fundamentals
+                            </h3>
 
-                    <a href="https://learn.microsoft.com/api/credentials/share/en-us/MohannadQasim/FBD55E76475377EF?sharingId=F4743FDE21D13EF1"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="text-xs font-mono text-blue-400 hover:underline flex items-center gap-1">
-                        <span>Verify Badge</span>
-                        <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
-                    </a>
+                            <p class="text-slate-400 text-xs mt-2">
+                                Validates foundational knowledge of Microsoft Azure cloud services,
+                                architecture, security, governance, and cloud management.
+                            </p>
+                        </div>
+
+                        <div class="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between">
+                            <span class="text-xs font-mono text-slate-500">
+                                Microsoft Credential · AZ-900
+                            </span>
+
+                            <a href="https://learn.microsoft.com/api/credentials/share/en-us/MohannadQasim/FBD55E76475377EF?sharingId=F4743FDE21D13EF1"
+                                target="_blank" rel="noopener noreferrer"
+                                class="text-xs font-mono text-blue-400 hover:underline flex items-center gap-1">
+                                <span>Verify Badge</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- 3. Associate: AWS Certified Solutions Architect - Associate -->
+                    <div
+                        class="bg-slate-900/80 border border-slate-800 hover:border-cyan-500/50 rounded-2xl p-6 transition-all duration-300 flex flex-col justify-between group">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span
+                                    class="px-2.5 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-[10px] font-mono uppercase">Associate
+                                    Level</span>
+                                <i class="fa-brands fa-aws text-cyan-400 text-2xl"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-white group-hover:text-cyan-400 transition-colors">
+                                AWS Certified Solutions Architect – Associate
+                            </h3>
+                            <p class="text-slate-400 text-xs mt-2">
+                                Demonstrates expertise in designing well-architected distributed systems on AWS that are
+                                scalable, resilient, and secure.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between">
+                            <span class="text-xs font-mono text-slate-500">AWS Credential</span>
+                            <a href="https://www.credly.com/badges/0b0f3e48-90b8-48e6-8980-e07211ce9367/"
+                                target="_blank"
+                                class="text-xs font-mono text-cyan-400 hover:underline flex items-center gap-1">
+                                <span>Verify Badge</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- 4. Associate: AWS Certified SysOps Administrator - Associate -->
+                    <div
+                        class="bg-slate-900/80 border border-slate-800 hover:border-cyan-500/50 rounded-2xl p-6 transition-all duration-300 flex flex-col justify-between group">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span
+                                    class="px-2.5 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-[10px] font-mono uppercase">Associate
+                                    Level</span>
+                                <i class="fa-brands fa-aws text-cyan-400 text-2xl"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-white group-hover:text-cyan-400 transition-colors">
+                                AWS Certified SysOps Administrator – Associate
+                            </h3>
+                            <p class="text-slate-400 text-xs mt-2">
+                                Validates technical expertise in deployment, management, security, and operations on
+                                AWS, including monitoring and troubleshooting.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between">
+                            <span class="text-xs font-mono text-slate-500">AWS Credential</span>
+                            <a href="https://www.credly.com/badges/8db272a3-9016-435b-b061-ced3f3d42e73/"
+                                target="_blank"
+                                class="text-xs font-mono text-cyan-400 hover:underline flex items-center gap-1">
+                                <span>Verify Badge</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- 5. Associate: AWS Certified Developer - Associate -->
+                    <div
+                        class="bg-slate-900/80 border border-slate-800 hover:border-cyan-500/50 rounded-2xl p-6 transition-all duration-300 flex flex-col justify-between group">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span
+                                    class="px-2.5 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-[10px] font-mono uppercase">Associate
+                                    Level</span>
+                                <i class="fa-brands fa-aws text-cyan-400 text-2xl"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-white group-hover:text-cyan-400 transition-colors">
+                                AWS Certified Developer – Associate
+                            </h3>
+                            <p class="text-slate-400 text-xs mt-2">
+                                Demonstrates proficiency in developing, deploying, and debugging cloud-based
+                                applications using AWS core services.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between">
+                            <span class="text-xs font-mono text-slate-500">AWS Credential</span>
+                            <a href="https://www.credly.com/badges/3190a922-6f7d-428e-a5d8-20d997c17202/"
+                                target="_blank"
+                                class="text-xs font-mono text-cyan-400 hover:underline flex items-center gap-1">
+                                <span>Verify Badge</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                            </a>
+                        </div>
+                    </div>
+
                 </div>
             </div>
-
-            <!-- 3. Associate: AWS Certified Solutions Architect - Associate -->
-            <div class="bg-slate-900/80 border border-slate-800 hover:border-cyan-500/50 rounded-2xl p-6 transition-all duration-300 flex flex-col justify-between group">
-                <div>
-                <div class="flex items-center justify-between mb-4">
-                    <span class="px-2.5 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-[10px] font-mono uppercase">Associate Level</span>
-                    <i class="fa-brands fa-aws text-cyan-400 text-2xl"></i>
-                </div>
-                <h3 class="text-lg font-bold text-white group-hover:text-cyan-400 transition-colors">
-                    AWS Certified Solutions Architect – Associate
-                </h3>
-                <p class="text-slate-400 text-xs mt-2">
-                    Demonstrates expertise in designing well-architected distributed systems on AWS that are scalable, resilient, and secure.
-                </p>
-                </div>
-                <div class="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between">
-                <span class="text-xs font-mono text-slate-500">AWS Credential</span>
-                <a href="https://www.credly.com/badges/0b0f3e48-90b8-48e6-8980-e07211ce9367/" target="_blank" class="text-xs font-mono text-cyan-400 hover:underline flex items-center gap-1">
-                    <span>Verify Badge</span>
-                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
-                </a>
-                </div>
-            </div>
-
-            <!-- 4. Associate: AWS Certified SysOps Administrator - Associate -->
-            <div class="bg-slate-900/80 border border-slate-800 hover:border-cyan-500/50 rounded-2xl p-6 transition-all duration-300 flex flex-col justify-between group">
-                <div>
-                <div class="flex items-center justify-between mb-4">
-                    <span class="px-2.5 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-[10px] font-mono uppercase">Associate Level</span>
-                    <i class="fa-brands fa-aws text-cyan-400 text-2xl"></i>
-                </div>
-                <h3 class="text-lg font-bold text-white group-hover:text-cyan-400 transition-colors">
-                    AWS Certified SysOps Administrator – Associate
-                </h3>
-                <p class="text-slate-400 text-xs mt-2">
-                    Validates technical expertise in deployment, management, security, and operations on AWS, including monitoring and troubleshooting.
-                </p>
-                </div>
-                <div class="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between">
-                <span class="text-xs font-mono text-slate-500">AWS Credential</span>
-                <a href="https://www.credly.com/badges/8db272a3-9016-435b-b061-ced3f3d42e73/" target="_blank" class="text-xs font-mono text-cyan-400 hover:underline flex items-center gap-1">
-                    <span>Verify Badge</span>
-                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
-                </a>
-                </div>
-            </div>
-
-            <!-- 5. Associate: AWS Certified Developer - Associate -->
-            <div class="bg-slate-900/80 border border-slate-800 hover:border-cyan-500/50 rounded-2xl p-6 transition-all duration-300 flex flex-col justify-between group">
-                <div>
-                <div class="flex items-center justify-between mb-4">
-                    <span class="px-2.5 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-[10px] font-mono uppercase">Associate Level</span>
-                    <i class="fa-brands fa-aws text-cyan-400 text-2xl"></i>
-                </div>
-                <h3 class="text-lg font-bold text-white group-hover:text-cyan-400 transition-colors">
-                    AWS Certified Developer – Associate
-                </h3>
-                <p class="text-slate-400 text-xs mt-2">
-                    Demonstrates proficiency in developing, deploying, and debugging cloud-based applications using AWS core services.
-                </p>
-                </div>
-                <div class="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between">
-                <span class="text-xs font-mono text-slate-500">AWS Credential</span>
-                <a href="https://www.credly.com/badges/3190a922-6f7d-428e-a5d8-20d997c17202/" target="_blank" class="text-xs font-mono text-cyan-400 hover:underline flex items-center gap-1">
-                    <span>Verify Badge</span>
-                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
-                </a>
-                </div>
-            </div>
-
-            </div>
-        </div>
         </section>
 
         <!-- Skills Matrix -->
         <!-- // SKILLS MATRIX SECTION -->
         <section id="skills" class="py-20 border-t border-slate-800/80 bg-slate-950/40">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            
-            <!-- Section Header -->
-            <div class="text-center max-w-3xl mx-auto mb-16">
-            <span class="text-cyan-400 text-xs font-mono tracking-widest uppercase">// TECH STACK & CAPABILITIES</span>
-            <h2 class="text-3xl font-bold text-white mt-2">Technical Skills Matrix</h2>
-            <p class="text-slate-400 text-sm mt-2">Hands-on expertise across cloud infrastructure, containerization, CI/CD automation, and observability</p>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-cyan-400 text-xs font-mono tracking-widest uppercase">// TECH STACK &
+                        CAPABILITIES</span>
+                    <h2 class="text-3xl font-bold text-white mt-2">Technical Skills Matrix</h2>
+                    <p class="text-slate-400 text-sm mt-2">Hands-on expertise across cloud infrastructure,
+                        containerization, CI/CD automation, and observability</p>
+                </div>
+
+                <!-- 4-Pillar Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                    <!-- Pillar 1: AWS & Cloud Platforms -->
+                    <div
+                        class="bg-slate-900/60 border border-slate-800/90 rounded-2xl p-6 hover:border-amber-500/40 transition-all duration-300 shadow-lg">
+                        <div class="flex items-center space-x-3 mb-6 border-b border-slate-800 pb-4">
+                            <div
+                                class="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-500">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                    <path
+                                        d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-white">Cloud Infrastructure</h3>
+                                <p class="text-xs text-slate-400">AWS Core Services & Multi-Cloud Platforms</p>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-wrap gap-2">
+                            <span
+                                class="bg-amber-500/10 text-amber-300 border border-amber-500/20 px-3 py-1.5 rounded-lg text-xs font-medium">Amazon
+                                EC2</span>
+                            <span
+                                class="bg-amber-500/10 text-amber-300 border border-amber-500/20 px-3 py-1.5 rounded-lg text-xs font-medium">AWS
+                                S3</span>
+                            <span
+                                class="bg-amber-500/10 text-amber-300 border border-amber-500/20 px-3 py-1.5 rounded-lg text-xs font-medium">AWS
+                                IAM</span>
+                            <span
+                                class="bg-amber-500/10 text-amber-300 border border-amber-500/20 px-3 py-1.5 rounded-lg text-xs font-medium">AWS
+                                EKS & ECS</span>
+                            <span
+                                class="bg-amber-500/10 text-amber-300 border border-amber-500/20 px-3 py-1.5 rounded-lg text-xs font-medium">AWS
+                                ECR</span>
+                        </div>
+                    </div>
+
+                    <!-- Pillar 2: IaC & CI/CD Pipelines -->
+                    <div
+                        class="bg-slate-900/60 border border-slate-800/90 rounded-2xl p-6 hover:border-cyan-500/40 transition-all duration-300 shadow-lg">
+                        <div class="flex items-center space-x-3 mb-6 border-b border-slate-800 pb-4">
+                            <div
+                                class="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-white">IaC & CI/CD Pipelines</h3>
+                                <p class="text-xs text-slate-400">Automated Provisioning & Continuous Deployment</p>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-wrap gap-2">
+                            <span
+                                class="bg-cyan-500/10 text-cyan-300 border border-cyan-500/20 px-3 py-1.5 rounded-lg text-xs font-medium">Terraform
+                                (IaC)</span>
+                            <span
+                                class="bg-cyan-500/10 text-cyan-300 border border-cyan-500/20 px-3 py-1.5 rounded-lg text-xs font-medium">AWS
+                                CloudFormation</span>
+                            <span
+                                class="bg-cyan-500/10 text-cyan-300 border border-cyan-500/20 px-3 py-1.5 rounded-lg text-xs font-medium">GitHub
+                                Actions</span>
+                            <span
+                                class="bg-cyan-500/10 text-cyan-300 border border-cyan-500/20 px-3 py-1.5 rounded-lg text-xs font-medium">Jenkins</span>
+                            <span
+                                class="bg-slate-800 text-slate-300 border border-slate-700 px-3 py-1.5 rounded-lg text-xs font-medium">GitHub</span>
+                        </div>
+                    </div>
+
+                    <!-- Pillar 3: Containerization & Orchestration -->
+                    <div
+                        class="bg-slate-900/60 border border-slate-800/90 rounded-2xl p-6 hover:border-blue-500/40 transition-all duration-300 shadow-lg">
+                        <div class="flex items-center space-x-3 mb-6 border-b border-slate-800 pb-4">
+                            <div
+                                class="w-10 h-10 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-white">Containers & Orchestration</h3>
+                                <p class="text-xs text-slate-400">Packaging, Microservices & Cluster Scaling</p>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-wrap gap-2">
+                            <span
+                                class="bg-blue-500/10 text-blue-300 border border-blue-500/20 px-3 py-1.5 rounded-lg text-xs font-medium">Docker</span>
+                            <span
+                                class="bg-blue-500/10 text-blue-300 border border-blue-500/20 px-3 py-1.5 rounded-lg text-xs font-medium">Kubernetes</span>
+                            <span
+                                class="bg-blue-500/10 text-blue-300 border border-blue-500/20 px-3 py-1.5 rounded-lg text-xs font-medium">Docker
+                                Compose</span>
+                        </div>
+                    </div>
+
+                    <!-- Pillar 4: Monitoring, Systems & Web -->
+                    <div
+                        class="bg-slate-900/60 border border-slate-800/90 rounded-2xl p-6 hover:border-emerald-500/40 transition-all duration-300 shadow-lg">
+                        <div class="flex items-center space-x-3 mb-6 border-b border-slate-800 pb-4">
+                            <div
+                                class="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-white">Monitoring & Systems</h3>
+                                <p class="text-xs text-slate-400">Observability, System CLI & Web Technologies</p>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-wrap gap-2">
+                            <span
+                                class="bg-emerald-500/10 text-emerald-300 border border-emerald-500/20 px-3 py-1.5 rounded-lg text-xs font-medium">AWS
+                                CloudWatch</span>
+                            <span
+                                class="bg-slate-800 text-slate-300 border border-slate-700 px-3 py-1.5 rounded-lg text-xs font-medium">Linux
+                                CLI & Bash</span>
+                        </div>
+                    </div>
+
+                </div>
             </div>
-
-            <!-- 4-Pillar Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-            
-            <!-- Pillar 1: AWS & Cloud Platforms -->
-            <div class="bg-slate-900/60 border border-slate-800/90 rounded-2xl p-6 hover:border-amber-500/40 transition-all duration-300 shadow-lg">
-                <div class="flex items-center space-x-3 mb-6 border-b border-slate-800 pb-4">
-                <div class="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-500">
-                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z"/></svg>
-                </div>
-                <div>
-                    <h3 class="text-lg font-bold text-white">Cloud Infrastructure</h3>
-                    <p class="text-xs text-slate-400">AWS Core Services & Multi-Cloud Platforms</p>
-                </div>
-                </div>
-
-                <div class="flex flex-wrap gap-2">
-                <span class="bg-amber-500/10 text-amber-300 border border-amber-500/20 px-3 py-1.5 rounded-lg text-xs font-medium">Amazon EC2</span>
-                <span class="bg-amber-500/10 text-amber-300 border border-amber-500/20 px-3 py-1.5 rounded-lg text-xs font-medium">AWS S3</span>
-                <span class="bg-amber-500/10 text-amber-300 border border-amber-500/20 px-3 py-1.5 rounded-lg text-xs font-medium">AWS IAM</span>
-                <span class="bg-amber-500/10 text-amber-300 border border-amber-500/20 px-3 py-1.5 rounded-lg text-xs font-medium">AWS EKS & ECS</span>
-                <span class="bg-amber-500/10 text-amber-300 border border-amber-500/20 px-3 py-1.5 rounded-lg text-xs font-medium">AWS ECR</span>
-                </div>
-            </div>
-
-            <!-- Pillar 2: IaC & CI/CD Pipelines -->
-            <div class="bg-slate-900/60 border border-slate-800/90 rounded-2xl p-6 hover:border-cyan-500/40 transition-all duration-300 shadow-lg">
-                <div class="flex items-center space-x-3 mb-6 border-b border-slate-800 pb-4">
-                <div class="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
-                </div>
-                <div>
-                    <h3 class="text-lg font-bold text-white">IaC & CI/CD Pipelines</h3>
-                    <p class="text-xs text-slate-400">Automated Provisioning & Continuous Deployment</p>
-                </div>
-                </div>
-
-                <div class="flex flex-wrap gap-2">
-                <span class="bg-cyan-500/10 text-cyan-300 border border-cyan-500/20 px-3 py-1.5 rounded-lg text-xs font-medium">Terraform (IaC)</span>
-                <span class="bg-cyan-500/10 text-cyan-300 border border-cyan-500/20 px-3 py-1.5 rounded-lg text-xs font-medium">AWS CloudFormation</span>
-                <span class="bg-cyan-500/10 text-cyan-300 border border-cyan-500/20 px-3 py-1.5 rounded-lg text-xs font-medium">GitHub Actions</span>
-                <span class="bg-cyan-500/10 text-cyan-300 border border-cyan-500/20 px-3 py-1.5 rounded-lg text-xs font-medium">Jenkins</span>
-                <span class="bg-slate-800 text-slate-300 border border-slate-700 px-3 py-1.5 rounded-lg text-xs font-medium">GitHub</span>
-                </div>
-            </div>
-
-            <!-- Pillar 3: Containerization & Orchestration -->
-            <div class="bg-slate-900/60 border border-slate-800/90 rounded-2xl p-6 hover:border-blue-500/40 transition-all duration-300 shadow-lg">
-                <div class="flex items-center space-x-3 mb-6 border-b border-slate-800 pb-4">
-                <div class="w-10 h-10 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
-                </div>
-                <div>
-                    <h3 class="text-lg font-bold text-white">Containers & Orchestration</h3>
-                    <p class="text-xs text-slate-400">Packaging, Microservices & Cluster Scaling</p>
-                </div>
-                </div>
-
-                <div class="flex flex-wrap gap-2">
-                <span class="bg-blue-500/10 text-blue-300 border border-blue-500/20 px-3 py-1.5 rounded-lg text-xs font-medium">Docker</span>
-                <span class="bg-blue-500/10 text-blue-300 border border-blue-500/20 px-3 py-1.5 rounded-lg text-xs font-medium">Kubernetes</span>
-                <span class="bg-blue-500/10 text-blue-300 border border-blue-500/20 px-3 py-1.5 rounded-lg text-xs font-medium">Docker Compose</span>
-                </div>
-            </div>
-
-            <!-- Pillar 4: Monitoring, Systems & Web -->
-            <div class="bg-slate-900/60 border border-slate-800/90 rounded-2xl p-6 hover:border-emerald-500/40 transition-all duration-300 shadow-lg">
-                <div class="flex items-center space-x-3 mb-6 border-b border-slate-800 pb-4">
-                <div class="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
-                </div>
-                <div>
-                    <h3 class="text-lg font-bold text-white">Monitoring & Systems</h3>
-                    <p class="text-xs text-slate-400">Observability, System CLI & Web Technologies</p>
-                </div>
-                </div>
-
-                <div class="flex flex-wrap gap-2">
-                <span class="bg-emerald-500/10 text-emerald-300 border border-emerald-500/20 px-3 py-1.5 rounded-lg text-xs font-medium">AWS CloudWatch</span>
-                <span class="bg-slate-800 text-slate-300 border border-slate-700 px-3 py-1.5 rounded-lg text-xs font-medium">Linux CLI & Bash</span>
-                </div>
-            </div>
-
-            </div>
-        </div>
         </section>
 
         <!-- Projects Showcase Section -->
         <section id="projects" class="py-20 border-t border-slate-800/80 bg-slate-950/60">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            
-            <!-- Section Header -->
-            <div class="text-center max-w-3xl mx-auto mb-16">
-            <span class="text-cyan-400 text-xs font-mono tracking-widest uppercase">// Portfolio Projects</span>
-            <h2 class="text-3xl font-bold text-white mt-2">CI/CD & Cloud Showcase</h2>
-            <p class="text-slate-400 text-sm mt-2">Hands-on automated infrastructure, containerized deployments, and cloud architectures</p>
-            </div>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            
-            <!-- Single Card: AWS CodePipeline & Terraform Infrastructure -->
-            <div class="bg-slate-900/80 border border-slate-800 hover:border-cyan-500/50 rounded-2xl p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-cyan-500/10 flex flex-col justify-between group">
-                <div>
-                <!-- Status Badge -->
-                <div class="flex items-center justify-between mb-4">
-                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-mono">
-                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                    Live on EC2
-                    </span>
-                    <span class="text-xs font-mono text-slate-500">v1.0.0</span>
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-cyan-400 text-xs font-mono tracking-widest uppercase">// Portfolio Projects</span>
+                    <h2 class="text-3xl font-bold text-white mt-2">CI/CD & Cloud Showcase</h2>
+                    <p class="text-slate-400 text-sm mt-2">Hands-on automated infrastructure, containerized deployments,
+                        and cloud architectures</p>
                 </div>
 
-                <!-- Project Title & Short Description -->
-                <h3 class="text-xl font-bold text-white group-hover:text-cyan-400 transition-colors">
-                    Automated AWS Portfolio Engine
-                </h3>
-                <p class="text-slate-400 text-xs leading-relaxed mt-2.5">
-                    100% AWS-native CI/CD portfolio pipeline. Provisioned with Terraform (VPC, Security Groups, EC2, ECR, CodeCommit, CodePipeline) to automatically build, package, and deploy this site inside a Docker container on code push.
-                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
 
-                <!-- Compact Pipeline Flow -->
-                <div class="mt-5 pt-4 border-t border-slate-800/80">
-                    <div class="text-[11px] font-mono text-slate-400 mb-2">// PIPELINE ARCHITECTURE</div>
-                    <div class="flex flex-wrap gap-1.5 font-mono text-[11px]">
-                    <span class="bg-slate-800 text-slate-300 px-2 py-0.5 rounded border border-slate-700">CodeCommit</span>
-                    <span class="text-slate-500">→</span>
-                    <span class="bg-slate-800 text-slate-300 px-2 py-0.5 rounded border border-slate-700">CodePipeline</span>
-                    <span class="text-slate-500">→</span>
-                    <span class="bg-slate-800 text-slate-300 px-2 py-0.5 rounded border border-slate-700">CodeBuild</span>
-                    <span class="text-slate-500">→</span>
-                    <span class="bg-slate-800 text-slate-300 px-2 py-0.5 rounded border border-slate-700">ECR</span>
-                    <span class="text-slate-500">→</span>
-                    <span class="bg-slate-800 text-slate-300 px-2 py-0.5 rounded border border-slate-700">EC2</span>
+                    <!-- Single Card: AWS CodePipeline & Terraform Infrastructure -->
+                    <div
+                        class="bg-slate-900/80 border border-slate-800 hover:border-cyan-500/50 rounded-2xl p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-cyan-500/10 flex flex-col justify-between group">
+                        <div>
+                            <!-- Status Badge -->
+                            <div class="flex items-center justify-between mb-4">
+                                <span
+                                    class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-mono">
+                                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                                    Live on EC2
+                                </span>
+                                <span class="text-xs font-mono text-slate-500">v1.0.0</span>
+                            </div>
+
+                            <!-- Project Title & Short Description -->
+                            <h3 class="text-xl font-bold text-white group-hover:text-cyan-400 transition-colors">
+                                Automated AWS Portfolio Engine
+                            </h3>
+                            <p class="text-slate-400 text-xs leading-relaxed mt-2.5">
+                                100% AWS-native CI/CD portfolio pipeline. Provisioned with Terraform (VPC, Security
+                                Groups, EC2, ECR, CodeCommit, CodePipeline) to automatically build, package, and deploy
+                                this site inside a Docker container on code push.
+                            </p>
+
+                            <!-- Compact Pipeline Flow -->
+                            <div class="mt-5 pt-4 border-t border-slate-800/80">
+                                <div class="text-[11px] font-mono text-slate-400 mb-2">// PIPELINE ARCHITECTURE</div>
+                                <div class="flex flex-wrap gap-1.5 font-mono text-[11px]">
+                                    <span
+                                        class="bg-slate-800 text-slate-300 px-2 py-0.5 rounded border border-slate-700">CodeCommit</span>
+                                    <span class="text-slate-500">→</span>
+                                    <span
+                                        class="bg-slate-800 text-slate-300 px-2 py-0.5 rounded border border-slate-700">CodePipeline</span>
+                                    <span class="text-slate-500">→</span>
+                                    <span
+                                        class="bg-slate-800 text-slate-300 px-2 py-0.5 rounded border border-slate-700">CodeBuild</span>
+                                    <span class="text-slate-500">→</span>
+                                    <span
+                                        class="bg-slate-800 text-slate-300 px-2 py-0.5 rounded border border-slate-700">ECR</span>
+                                    <span class="text-slate-500">→</span>
+                                    <span
+                                        class="bg-slate-800 text-slate-300 px-2 py-0.5 rounded border border-slate-700">EC2</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tech Stack Tags & Link -->
+                        <div class="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between">
+                            <div class="flex flex-wrap gap-1.5">
+                                <span
+                                    class="bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 px-2 py-0.5 rounded text-[10px] font-mono">Terraform</span>
+                                <span
+                                    class="bg-blue-500/10 text-blue-400 border border-blue-500/20 px-2 py-0.5 rounded text-[10px] font-mono">Docker</span>
+                                <span
+                                    class="bg-amber-500/10 text-amber-400 border border-amber-500/20 px-2 py-0.5 rounded text-[10px] font-mono">AWS</span>
+                            </div>
+                            <a href="https://mohanad-portfolio.click/" target="_blank"
+                                class="text-xs font-mono text-cyan-400 hover:text-cyan-300 flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+                                <span>View Live</span>
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                                </svg>
+                            </a>
+                        </div>
                     </div>
-                </div>
-                </div>
 
-                <!-- Tech Stack Tags & Link -->
-                <div class="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between">
-                <div class="flex flex-wrap gap-1.5">
-                    <span class="bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 px-2 py-0.5 rounded text-[10px] font-mono">Terraform</span>
-                    <span class="bg-blue-500/10 text-blue-400 border border-blue-500/20 px-2 py-0.5 rounded text-[10px] font-mono">Docker</span>
-                    <span class="bg-amber-500/10 text-amber-400 border border-amber-500/20 px-2 py-0.5 rounded text-[10px] font-mono">AWS</span>
-                </div>
-                <a href="https://mohanad-portfolio.click/" target="_blank" class="text-xs font-mono text-cyan-400 hover:text-cyan-300 flex items-center gap-1 group-hover:translate-x-1 transition-transform">
-                    <span>View Live</span>
-                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                </a>
                 </div>
             </div>
-
-            </div>
-        </div>
         </section>
 
 
-<!-- ========================================== -->
-<!-- AWS INFRASTRUCTURE & DEPLOYMENT WORKFLOW   -->
-<!-- ========================================== -->
-
-<section id="aws-guide" class="py-20 border-t border-slate-800/80 bg-slate-950/80">
-
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
         <!-- ========================================== -->
-        <!-- SECTION HEADER                             -->
+        <!-- AWS INFRASTRUCTURE & DEPLOYMENT WORKFLOW   -->
         <!-- ========================================== -->
 
-        <div class="text-center max-w-3xl mx-auto mb-16">
+        <section id="aws-guide" class="py-20 border-t border-slate-800/80 bg-slate-950/80">
 
-            <span class="text-amber-500 text-xs font-mono tracking-widest uppercase">
-                // AWS DEPLOYMENT SPECS
-            </span>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-            <h2 class="text-3xl font-bold text-white mt-2">
-                AWS Native Infrastructure
-            </h2>
+                <!-- ========================================== -->
+                <!-- SECTION HEADER                             -->
+                <!-- ========================================== -->
 
-            <p class="text-slate-400 text-sm mt-2">
-                Terraform-provisioned infrastructure with automated Docker
-                deployments through GitHub and AWS CodeBuild.
-            </p>
+                <div class="text-center max-w-3xl mx-auto mb-16">
 
-        </div>
+                    <span class="text-amber-500 text-xs font-mono tracking-widest uppercase">
+                        // AWS DEPLOYMENT SPECS
+                    </span>
 
+                    <h2 class="text-3xl font-bold text-white mt-2">
+                        AWS Native Infrastructure
+                    </h2>
 
-        <!-- ========================================== -->
-        <!-- TOP INFRASTRUCTURE CARDS                   -->
-        <!-- ========================================== -->
+                    <p class="text-slate-400 text-sm mt-2">
+                        Terraform-provisioned infrastructure with automated Docker
+                        deployments through GitHub and AWS CodeBuild.
+                    </p>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
-
-
-            <!-- CARD 1: EC2 -->
-            <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-4 flex items-center space-x-3">
-
-                <div class="p-2.5 bg-amber-500/10 border border-amber-500/20 rounded-lg text-amber-500">
-                    <i class="fa-brands fa-aws text-xl"></i>
                 </div>
 
-                <div>
-                    <div class="text-[10px] font-mono text-slate-400 uppercase">
-                        Compute Instance
+
+                <!-- ========================================== -->
+                <!-- TOP INFRASTRUCTURE CARDS                   -->
+                <!-- ========================================== -->
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+
+
+                    <!-- CARD 1: EC2 -->
+                    <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-4 flex items-center space-x-3">
+
+                        <div class="p-2.5 bg-amber-500/10 border border-amber-500/20 rounded-lg text-amber-500">
+                            <i class="fa-brands fa-aws text-xl"></i>
+                        </div>
+
+                        <div>
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">
+                                Compute Instance
+                            </div>
+
+                            <div class="text-sm font-bold text-white font-mono">
+                                EC2 (t2.micro)
+                            </div>
+
+                            <div class="text-[10px] font-mono text-emerald-400">
+                                Elastic IP: 184.196.172.2
+                            </div>
+                        </div>
+
                     </div>
 
-                    <div class="text-sm font-bold text-white font-mono">
-                        EC2 (t2.micro)
+
+                    <!-- CARD 2: DOCKER -->
+                    <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-4 flex items-center space-x-3">
+
+                        <div class="p-2.5 bg-blue-500/10 border border-blue-500/20 rounded-lg text-blue-400">
+                            <i class="fa-brands fa-docker text-xl"></i>
+                        </div>
+
+                        <div>
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">
+                                Container Runtime
+                            </div>
+
+                            <div class="text-sm font-bold text-white font-mono">
+                                Docker + Nginx Alpine
+                            </div>
+
+                            <div class="text-[10px] font-mono text-cyan-400">
+                                Localhost:8080 → Port 80
+                            </div>
+                        </div>
+
                     </div>
 
-                    <div class="text-[10px] font-mono text-emerald-400">
-                        Elastic IP: 184.196.172.2
+
+                    <!-- CARD 3: TERRAFORM -->
+                    <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-4 flex items-center space-x-3">
+
+                        <div class="p-2.5 bg-cyan-500/10 border border-cyan-500/20 rounded-lg text-cyan-400">
+                            <i class="fa-solid fa-code-branch text-xl"></i>
+                        </div>
+
+                        <div>
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">
+                                Provisioning Engine
+                            </div>
+
+                            <div class="text-sm font-bold text-white font-mono">
+                                Terraform (IaC)
+                            </div>
+
+                            <div class="text-[10px] font-mono text-cyan-400">
+                                Infrastructure Managed
+                            </div>
+                        </div>
+
                     </div>
+
+
+                    <!-- CARD 4: CODEBUILD -->
+                    <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-4 flex items-center space-x-3">
+
+                        <div class="p-2.5 bg-emerald-500/10 border border-emerald-500/20 rounded-lg text-emerald-400">
+                            <i class="fa-solid fa-circle-check text-xl"></i>
+                        </div>
+
+                        <div>
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">
+                                CI/CD Automation
+                            </div>
+
+                            <div class="text-sm font-bold text-white font-mono">
+                                AWS CodeBuild
+                            </div>
+
+                            <div class="text-[10px] font-mono text-emerald-400">
+                                GitHub Webhook Enabled
+                            </div>
+                        </div>
+
+                    </div>
+
                 </div>
+
+
+                <!-- ========================================== -->
+                <!-- AUTOMATED DEPLOYMENT WORKFLOW             -->
+                <!-- ========================================== -->
+
+                <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-2xl">
+
+
+                    <!-- WORKFLOW HEADER -->
+                    <div class="flex flex-wrap items-center justify-between gap-3 mb-6 pb-4 border-b border-slate-800">
+
+                        <div class="flex items-center space-x-2">
+
+                            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping"></span>
+
+                            <span class="text-xs font-mono text-white font-bold uppercase tracking-wider">
+                                Automated CI/CD Deployment Workflow
+                            </span>
+
+                        </div>
+
+                        <span
+                            class="text-xs font-mono text-slate-400 bg-slate-950 px-2.5 py-1 rounded border border-slate-800">
+                            Region: us-east-1
+                        </span>
+
+                    </div>
+
+
+                    <!-- ========================================== -->
+                    <!-- FIRST ROW: SOURCE → TRIGGER → BUILD        -->
+                    <!-- ========================================== -->
+
+                    <div class="grid grid-cols-1 md:grid-cols-5 gap-3 font-mono text-xs text-center items-center">
+
+
+                        <!-- STEP 1: GITHUB -->
+                        <div class="p-4 bg-slate-950 rounded-xl border border-slate-800 flex flex-col items-center">
+
+                            <span class="text-amber-500 font-bold text-[10px] mb-1">
+                                01. SOURCE
+                            </span>
+
+                            <span class="text-white font-bold">
+                                GitHub
+                            </span>
+
+                            <span class="text-[10px] text-slate-500 mt-1">
+                                Push to Main Branch
+                            </span>
+
+                        </div>
+
+
+                        <!-- ARROW -->
+                        <div class="text-cyan-400 text-lg rotate-90 md:rotate-0">
+                            ➔
+                        </div>
+
+
+                        <!-- STEP 2: WEBHOOK -->
+                        <div class="p-4 bg-slate-950 rounded-xl border border-slate-800 flex flex-col items-center">
+
+                            <span class="text-amber-500 font-bold text-[10px] mb-1">
+                                02. TRIGGER
+                            </span>
+
+                            <span class="text-white font-bold">
+                                GitHub Webhook
+                            </span>
+
+                            <span class="text-[10px] text-slate-500 mt-1">
+                                Automatic Build Trigger
+                            </span>
+
+                        </div>
+
+
+                        <!-- ARROW -->
+                        <div class="text-cyan-400 text-lg rotate-90 md:rotate-0">
+                            ➔
+                        </div>
+
+
+                        <!-- STEP 3: CODEBUILD -->
+                        <div class="p-4 bg-slate-950 rounded-xl border border-slate-800 flex flex-col items-center">
+
+                            <span class="text-amber-500 font-bold text-[10px] mb-1">
+                                03. BUILD
+                            </span>
+
+                            <span class="text-white font-bold">
+                                AWS CodeBuild
+                            </span>
+
+                            <span class="text-[10px] text-slate-500 mt-1">
+                                Docker Build &amp; Push
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- DOWN ARROW -->
+                    <div class="my-4 flex justify-center text-cyan-400 text-xl">
+                        ↓
+                    </div>
+
+
+                    <!-- ========================================== -->
+                    <!-- SECOND ROW: ECR → SSM → EC2                -->
+                    <!-- ========================================== -->
+
+                    <div class="grid grid-cols-1 md:grid-cols-5 gap-3 font-mono text-xs text-center items-center">
+
+
+                        <!-- STEP 4: ECR -->
+                        <div class="p-4 bg-slate-950 rounded-xl border border-slate-800 flex flex-col items-center">
+
+                            <span class="text-amber-500 font-bold text-[10px] mb-1">
+                                04. REGISTRY
+                            </span>
+
+                            <span class="text-white font-bold">
+                                Amazon ECR
+                            </span>
+
+                            <span class="text-[10px] text-slate-500 mt-1">
+                                Docker Image Storage
+                            </span>
+
+                        </div>
+
+
+                        <!-- ARROW -->
+                        <div class="text-cyan-400 text-lg rotate-90 md:rotate-0">
+                            ➔
+                        </div>
+
+
+                        <!-- STEP 5: SSM -->
+                        <div class="p-4 bg-slate-950 rounded-xl border border-slate-800 flex flex-col items-center">
+
+                            <span class="text-amber-500 font-bold text-[10px] mb-1">
+                                05. AUTOMATION
+                            </span>
+
+                            <span class="text-white font-bold">
+                                AWS Systems Manager
+                            </span>
+
+                            <span class="text-[10px] text-slate-500 mt-1">
+                                SSM Run Command
+                            </span>
+
+                        </div>
+
+
+                        <!-- ARROW -->
+                        <div class="text-cyan-400 text-lg rotate-90 md:rotate-0">
+                            ➔
+                        </div>
+
+
+                        <!-- STEP 6: EC2 -->
+                        <div
+                            class="p-4 bg-slate-950 rounded-xl border border-amber-500/40 flex flex-col items-center shadow-lg shadow-amber-500/5">
+
+                            <span class="text-amber-400 font-bold text-[10px] mb-1">
+                                06. DEPLOY
+                            </span>
+
+                            <span class="text-amber-300 font-bold">
+                                EC2 + Docker
+                            </span>
+
+                            <span class="text-[10px] text-amber-400/80 mt-1">
+                                Pull &amp; Run Container
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- DOWN ARROW -->
+                    <div class="my-4 flex justify-center text-cyan-400 text-xl">
+                        ↓
+                    </div>
+
+
+                    <!-- ========================================== -->
+                    <!-- FINAL ROW: LIVE WEBSITE                   -->
+                    <!-- ========================================== -->
+
+                    <div class="flex justify-center">
+
+                        <div
+                            class="w-full md:max-w-md p-4 bg-slate-950 rounded-xl border border-emerald-500/30 flex flex-col items-center text-center font-mono text-xs">
+
+                            <span class="text-emerald-400 font-bold text-[10px] mb-1">
+                                07. LIVE WEBSITE
+                            </span>
+
+                            <span class="text-white font-bold">
+                                Nginx + HTTPS
+                            </span>
+
+                            <span class="text-[10px] text-slate-500 mt-1">
+                                Reverse Proxy • Let's Encrypt SSL
+                            </span>
+
+                            <a href="https://mohanad-portfolio.click" target="_blank" rel="noopener noreferrer"
+                                class="text-cyan-400 hover:text-cyan-300 text-xs mt-3 underline underline-offset-4">
+
+                                mohanad-portfolio.click ↗
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ========================================== -->
+                    <!-- INFRASTRUCTURE TECHNOLOGIES               -->
+                    <!-- ========================================== -->
+
+                    <div
+                        class="mt-6 pt-4 border-t border-slate-800 flex flex-wrap items-center justify-center gap-3 text-[10px] font-mono text-slate-400">
+
+                        <span class="bg-slate-950 border border-slate-800 px-3 py-1.5 rounded-lg">
+                            Terraform IaC
+                        </span>
+
+                        <span class="bg-slate-950 border border-slate-800 px-3 py-1.5 rounded-lg">
+                            Amazon Linux 2023
+                        </span>
+
+                        <span class="bg-slate-950 border border-slate-800 px-3 py-1.5 rounded-lg">
+                            Route 53 DNS
+                        </span>
+
+                        <span class="bg-slate-950 border border-slate-800 px-3 py-1.5 rounded-lg">
+                            IAM Roles
+                        </span>
+
+                        <span class="bg-slate-950 border border-slate-800 px-3 py-1.5 rounded-lg">
+                            No SSH Required
+                        </span>
+
+                    </div>
+
+                </div>
+                <!-- END WORKFLOW PANEL -->
 
             </div>
+            <!-- END MAX-WIDTH CONTAINER -->
 
-
-            <!-- CARD 2: DOCKER -->
-            <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-4 flex items-center space-x-3">
-
-                <div class="p-2.5 bg-blue-500/10 border border-blue-500/20 rounded-lg text-blue-400">
-                    <i class="fa-brands fa-docker text-xl"></i>
-                </div>
-
-                <div>
-                    <div class="text-[10px] font-mono text-slate-400 uppercase">
-                        Container Runtime
-                    </div>
-
-                    <div class="text-sm font-bold text-white font-mono">
-                        Docker + Nginx Alpine
-                    </div>
-
-                    <div class="text-[10px] font-mono text-cyan-400">
-                        Localhost:8080 → Port 80
-                    </div>
-                </div>
-
-            </div>
-
-
-            <!-- CARD 3: TERRAFORM -->
-            <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-4 flex items-center space-x-3">
-
-                <div class="p-2.5 bg-cyan-500/10 border border-cyan-500/20 rounded-lg text-cyan-400">
-                    <i class="fa-solid fa-code-branch text-xl"></i>
-                </div>
-
-                <div>
-                    <div class="text-[10px] font-mono text-slate-400 uppercase">
-                        Provisioning Engine
-                    </div>
-
-                    <div class="text-sm font-bold text-white font-mono">
-                        Terraform (IaC)
-                    </div>
-
-                    <div class="text-[10px] font-mono text-cyan-400">
-                        Infrastructure Managed
-                    </div>
-                </div>
-
-            </div>
-
-
-            <!-- CARD 4: CODEBUILD -->
-            <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-4 flex items-center space-x-3">
-
-                <div class="p-2.5 bg-emerald-500/10 border border-emerald-500/20 rounded-lg text-emerald-400">
-                    <i class="fa-solid fa-circle-check text-xl"></i>
-                </div>
-
-                <div>
-                    <div class="text-[10px] font-mono text-slate-400 uppercase">
-                        CI/CD Automation
-                    </div>
-
-                    <div class="text-sm font-bold text-white font-mono">
-                        AWS CodeBuild
-                    </div>
-
-                    <div class="text-[10px] font-mono text-emerald-400">
-                        GitHub Webhook Enabled
-                    </div>
-                </div>
-
-            </div>
-
-        </div>
-
-
-        <!-- ========================================== -->
-        <!-- AUTOMATED DEPLOYMENT WORKFLOW             -->
-        <!-- ========================================== -->
-
-        <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-2xl">
-
-
-            <!-- WORKFLOW HEADER -->
-            <div class="flex flex-wrap items-center justify-between gap-3 mb-6 pb-4 border-b border-slate-800">
-
-                <div class="flex items-center space-x-2">
-
-                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping"></span>
-
-                    <span class="text-xs font-mono text-white font-bold uppercase tracking-wider">
-                        Automated CI/CD Deployment Workflow
-                    </span>
-
-                </div>
-
-                <span class="text-xs font-mono text-slate-400 bg-slate-950 px-2.5 py-1 rounded border border-slate-800">
-                    Region: us-east-1
-                </span>
-
-            </div>
-
-
-            <!-- ========================================== -->
-            <!-- FIRST ROW: SOURCE → TRIGGER → BUILD        -->
-            <!-- ========================================== -->
-
-            <div class="grid grid-cols-1 md:grid-cols-5 gap-3 font-mono text-xs text-center items-center">
-
-
-                <!-- STEP 1: GITHUB -->
-                <div class="p-4 bg-slate-950 rounded-xl border border-slate-800 flex flex-col items-center">
-
-                    <span class="text-amber-500 font-bold text-[10px] mb-1">
-                        01. SOURCE
-                    </span>
-
-                    <span class="text-white font-bold">
-                        GitHub
-                    </span>
-
-                    <span class="text-[10px] text-slate-500 mt-1">
-                        Push to Main Branch
-                    </span>
-
-                </div>
-
-
-                <!-- ARROW -->
-                <div class="text-cyan-400 text-lg rotate-90 md:rotate-0">
-                    ➔
-                </div>
-
-
-                <!-- STEP 2: WEBHOOK -->
-                <div class="p-4 bg-slate-950 rounded-xl border border-slate-800 flex flex-col items-center">
-
-                    <span class="text-amber-500 font-bold text-[10px] mb-1">
-                        02. TRIGGER
-                    </span>
-
-                    <span class="text-white font-bold">
-                        GitHub Webhook
-                    </span>
-
-                    <span class="text-[10px] text-slate-500 mt-1">
-                        Automatic Build Trigger
-                    </span>
-
-                </div>
-
-
-                <!-- ARROW -->
-                <div class="text-cyan-400 text-lg rotate-90 md:rotate-0">
-                    ➔
-                </div>
-
-
-                <!-- STEP 3: CODEBUILD -->
-                <div class="p-4 bg-slate-950 rounded-xl border border-slate-800 flex flex-col items-center">
-
-                    <span class="text-amber-500 font-bold text-[10px] mb-1">
-                        03. BUILD
-                    </span>
-
-                    <span class="text-white font-bold">
-                        AWS CodeBuild
-                    </span>
-
-                    <span class="text-[10px] text-slate-500 mt-1">
-                        Docker Build &amp; Push
-                    </span>
-
-                </div>
-
-            </div>
-
-
-            <!-- DOWN ARROW -->
-            <div class="my-4 flex justify-center text-cyan-400 text-xl">
-                ↓
-            </div>
-
-
-            <!-- ========================================== -->
-            <!-- SECOND ROW: ECR → SSM → EC2                -->
-            <!-- ========================================== -->
-
-            <div class="grid grid-cols-1 md:grid-cols-5 gap-3 font-mono text-xs text-center items-center">
-
-
-                <!-- STEP 4: ECR -->
-                <div class="p-4 bg-slate-950 rounded-xl border border-slate-800 flex flex-col items-center">
-
-                    <span class="text-amber-500 font-bold text-[10px] mb-1">
-                        04. REGISTRY
-                    </span>
-
-                    <span class="text-white font-bold">
-                        Amazon ECR
-                    </span>
-
-                    <span class="text-[10px] text-slate-500 mt-1">
-                        Docker Image Storage
-                    </span>
-
-                </div>
-
-
-                <!-- ARROW -->
-                <div class="text-cyan-400 text-lg rotate-90 md:rotate-0">
-                    ➔
-                </div>
-
-
-                <!-- STEP 5: SSM -->
-                <div class="p-4 bg-slate-950 rounded-xl border border-slate-800 flex flex-col items-center">
-
-                    <span class="text-amber-500 font-bold text-[10px] mb-1">
-                        05. AUTOMATION
-                    </span>
-
-                    <span class="text-white font-bold">
-                        AWS Systems Manager
-                    </span>
-
-                    <span class="text-[10px] text-slate-500 mt-1">
-                        SSM Run Command
-                    </span>
-
-                </div>
-
-
-                <!-- ARROW -->
-                <div class="text-cyan-400 text-lg rotate-90 md:rotate-0">
-                    ➔
-                </div>
-
-
-                <!-- STEP 6: EC2 -->
-                <div class="p-4 bg-slate-950 rounded-xl border border-amber-500/40 flex flex-col items-center shadow-lg shadow-amber-500/5">
-
-                    <span class="text-amber-400 font-bold text-[10px] mb-1">
-                        06. DEPLOY
-                    </span>
-
-                    <span class="text-amber-300 font-bold">
-                        EC2 + Docker
-                    </span>
-
-                    <span class="text-[10px] text-amber-400/80 mt-1">
-                        Pull &amp; Run Container
-                    </span>
-
-                </div>
-
-            </div>
-
-
-            <!-- DOWN ARROW -->
-            <div class="my-4 flex justify-center text-cyan-400 text-xl">
-                ↓
-            </div>
-
-
-            <!-- ========================================== -->
-            <!-- FINAL ROW: LIVE WEBSITE                   -->
-            <!-- ========================================== -->
-
-            <div class="flex justify-center">
-
-                <div class="w-full md:max-w-md p-4 bg-slate-950 rounded-xl border border-emerald-500/30 flex flex-col items-center text-center font-mono text-xs">
-
-                    <span class="text-emerald-400 font-bold text-[10px] mb-1">
-                        07. LIVE WEBSITE
-                    </span>
-
-                    <span class="text-white font-bold">
-                        Nginx + HTTPS
-                    </span>
-
-                    <span class="text-[10px] text-slate-500 mt-1">
-                        Reverse Proxy • Let's Encrypt SSL
-                    </span>
-
-                    <a href="https://mohanad-portfolio.click"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       class="text-cyan-400 hover:text-cyan-300 text-xs mt-3 underline underline-offset-4">
-
-                        mohanad-portfolio.click ↗
-
-                    </a>
-
-                </div>
-
-            </div>
-
-
-            <!-- ========================================== -->
-            <!-- INFRASTRUCTURE TECHNOLOGIES               -->
-            <!-- ========================================== -->
-
-            <div class="mt-6 pt-4 border-t border-slate-800 flex flex-wrap items-center justify-center gap-3 text-[10px] font-mono text-slate-400">
-
-                <span class="bg-slate-950 border border-slate-800 px-3 py-1.5 rounded-lg">
-                    Terraform IaC
-                </span>
-
-                <span class="bg-slate-950 border border-slate-800 px-3 py-1.5 rounded-lg">
-                    Amazon Linux 2023
-                </span>
-
-                <span class="bg-slate-950 border border-slate-800 px-3 py-1.5 rounded-lg">
-                    Route 53 DNS
-                </span>
-
-                <span class="bg-slate-950 border border-slate-800 px-3 py-1.5 rounded-lg">
-                    IAM Roles
-                </span>
-
-                <span class="bg-slate-950 border border-slate-800 px-3 py-1.5 rounded-lg">
-                    No SSH Required
-                </span>
-
-            </div>
-
-        </div>
-        <!-- END WORKFLOW PANEL -->
-
-    </div>
-    <!-- END MAX-WIDTH CONTAINER -->
-
-</section>
-<!-- END AWS INFRASTRUCTURE SECTION -->
+        </section>
+        <!-- END AWS INFRASTRUCTURE SECTION -->
 
 
         <!-- Contact Section -->
         <!-- // GET IN TOUCH / CONTACT SECTION -->
         <section id="contact" class="py-20 border-t border-slate-800/80 bg-slate-950">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            
-            <!-- Section Header -->
-            <div class="text-center max-w-3xl mx-auto mb-16">
-            <span class="text-cyan-400 text-xs font-mono tracking-widest uppercase">// CONNECT</span>
-            <h2 class="text-3xl font-bold text-white mt-2">Get In Touch</h2>
-            <p class="text-slate-400 text-sm mt-2">Whether you have a cloud engineering role, a collaborative project, or a technical inquiry, feel free to reach out!</p>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-cyan-400 text-xs font-mono tracking-widest uppercase">// CONNECT</span>
+                    <h2 class="text-3xl font-bold text-white mt-2">Get In Touch</h2>
+                    <p class="text-slate-400 text-sm mt-2">Whether you have a cloud engineering role, a collaborative
+                        project, or a technical inquiry, feel free to reach out!</p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+                    <!-- Left Column: Direct Contact Info & Socials (5 Cols) -->
+                    <div class="lg:col-span-5 space-y-4">
+
+                        <!-- Email Card -->
+                        <a href="mailto:mohanad.qasim@hotmail.com"
+                            class="group bg-slate-900/60 border border-slate-800 hover:border-cyan-500/50 rounded-xl p-5 transition-all duration-300 flex items-center space-x-4">
+                            <div
+                                class="w-12 h-12 rounded-lg bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400 group-hover:scale-105 transition-transform">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="text-xs font-mono text-slate-400 uppercase">Email Address</div>
+                                <div class="text-white font-medium group-hover:text-cyan-400 transition-colors">
+                                    mohanad.qasim@hotmail.com</div>
+                            </div>
+                        </a>
+
+                        <!-- Phone Card -->
+                        <a href="tel:+962793020260"
+                            class="group bg-slate-900/60 border border-slate-800 hover:border-amber-500/50 rounded-xl p-5 transition-all duration-300 flex items-center space-x-4">
+                            <div
+                                class="w-12 h-12 rounded-lg bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 group-hover:scale-105 transition-transform">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="text-xs font-mono text-slate-400 uppercase">Phone / WhatsApp</div>
+                                <div class="text-white font-medium group-hover:text-amber-400 transition-colors">+962 79
+                                    30 20 260</div>
+                            </div>
+                        </a>
+
+                        <!-- Location Card -->
+                        <div class="bg-slate-900/60 border border-slate-800 rounded-xl p-5 flex items-center space-x-4">
+                            <div
+                                class="w-12 h-12 rounded-lg bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="text-xs font-mono text-slate-400 uppercase">Location</div>
+                                <div class="text-white font-medium">Amman, Jordan</div>
+                            </div>
+                        </div>
+
+                        <!-- Social Buttons Grid -->
+                        <div class="pt-4 grid grid-cols-2 gap-4">
+                            <a href="https://linkedin.com/in/mohanadqasim" target="_blank" rel="noopener noreferrer"
+                                class="flex items-center justify-center space-x-2 bg-slate-900 hover:bg-blue-600/20 border border-slate-800 hover:border-blue-500/50 text-slate-300 hover:text-white py-3 rounded-xl transition-all text-xs font-medium">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                                    <path
+                                        d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                                </svg>
+                                <span>LinkedIn Profile</span>
+                            </a>
+                            <a href="https://github.com/mohanadqasim" target="_blank" rel="noopener noreferrer"
+                                class="flex items-center justify-center space-x-2 bg-slate-900 hover:bg-slate-800 border border-slate-800 hover:border-slate-600 text-slate-300 hover:text-white py-3 rounded-xl transition-all text-xs font-medium">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                                    <path
+                                        d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                </svg>
+                                <span>GitHub Repos</span>
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <!-- Right Column: Interactive Terminal Quick Form (7 Cols) -->
+                    <div
+                        class="lg:col-span-7 bg-slate-900/80 border border-slate-800 rounded-2xl overflow-hidden shadow-2xl">
+
+                        <!-- Terminal Header Bar -->
+                        <div class="bg-slate-900 border-b border-slate-800 px-4 py-3 flex items-center justify-between">
+                            <div class="flex items-center space-x-2">
+                                <span class="w-3 h-3 rounded-full bg-red-500/80 inline-block"></span>
+                                <span class="w-3 h-3 rounded-full bg-yellow-500/80 inline-block"></span>
+                                <span class="w-3 h-3 rounded-full bg-green-500/80 inline-block"></span>
+                                <span class="text-xs font-mono text-slate-400 ml-2">send-message.sh</span>
+                            </div>
+                            <span class="text-xs font-mono text-cyan-400">STATUS: READY</span>
+                        </div>
+
+                        <!-- Interactive Form -->
+                        <form action="mailto:mohanad.qasim@hotmail.com" method="post" enctype="text/plain"
+                            class="p-6 space-y-4">
+                            <div>
+                                <label class="block text-xs font-mono text-slate-400 mb-1">$ YOUR_NAME</label>
+                                <input type="text" name="Sender Name" required placeholder="e.g. John Doe"
+                                    class="w-full bg-slate-950 border border-slate-800 rounded-lg px-4 py-2.5 text-sm text-white placeholder-slate-600 focus:outline-none focus:border-cyan-500 transition-colors font-mono">
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-mono text-slate-400 mb-1">$ YOUR_EMAIL</label>
+                                <input type="email" name="Sender Email" required placeholder="e.g. john@company.com"
+                                    class="w-full bg-slate-950 border border-slate-800 rounded-lg px-4 py-2.5 text-sm text-white placeholder-slate-600 focus:outline-none focus:border-cyan-500 transition-colors font-mono">
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-mono text-slate-400 mb-1">$ MESSAGE_BODY</label>
+                                <textarea name="Message" rows="4" required placeholder="Write your message here..."
+                                    class="w-full bg-slate-950 border border-slate-800 rounded-lg px-4 py-2.5 text-sm text-white placeholder-slate-600 focus:outline-none focus:border-cyan-500 transition-colors font-mono resize-none"></textarea>
+                            </div>
+
+                            <button type="submit"
+                                class="w-full bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold py-3 px-6 rounded-lg transition-all duration-200 flex items-center justify-center space-x-2 font-mono text-sm">
+                                <span>./dispatch_message.sh</span>
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                                </svg>
+                            </button>
+                        </form>
+
+                    </div>
+
+                </div>
             </div>
-
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-            
-            <!-- Left Column: Direct Contact Info & Socials (5 Cols) -->
-            <div class="lg:col-span-5 space-y-4">
-                
-                <!-- Email Card -->
-                <a href="mailto:mohanad.qasim@hotmail.com" class="group bg-slate-900/60 border border-slate-800 hover:border-cyan-500/50 rounded-xl p-5 transition-all duration-300 flex items-center space-x-4">
-                <div class="w-12 h-12 rounded-lg bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400 group-hover:scale-105 transition-transform">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-                </div>
-                <div>
-                    <div class="text-xs font-mono text-slate-400 uppercase">Email Address</div>
-                    <div class="text-white font-medium group-hover:text-cyan-400 transition-colors">mohanad.qasim@hotmail.com</div>
-                </div>
-                </a>
-
-                <!-- Phone Card -->
-                <a href="tel:+962793020260" class="group bg-slate-900/60 border border-slate-800 hover:border-amber-500/50 rounded-xl p-5 transition-all duration-300 flex items-center space-x-4">
-                <div class="w-12 h-12 rounded-lg bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 group-hover:scale-105 transition-transform">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
-                </div>
-                <div>
-                    <div class="text-xs font-mono text-slate-400 uppercase">Phone / WhatsApp</div>
-                    <div class="text-white font-medium group-hover:text-amber-400 transition-colors">+962 79 30 20 260</div>
-                </div>
-                </a>
-
-                <!-- Location Card -->
-                <div class="bg-slate-900/60 border border-slate-800 rounded-xl p-5 flex items-center space-x-4">
-                <div class="w-12 h-12 rounded-lg bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-                </div>
-                <div>
-                    <div class="text-xs font-mono text-slate-400 uppercase">Location</div>
-                    <div class="text-white font-medium">Amman, Jordan</div>
-                </div>
-                </div>
-
-                <!-- Social Buttons Grid -->
-                <div class="pt-4 grid grid-cols-2 gap-4">
-                <a href="https://linkedin.com/in/mohanadqasim" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center space-x-2 bg-slate-900 hover:bg-blue-600/20 border border-slate-800 hover:border-blue-500/50 text-slate-300 hover:text-white py-3 rounded-xl transition-all text-xs font-medium">
-                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-                    <span>LinkedIn Profile</span>
-                </a>
-                <a href="https://github.com/mohanadqasim" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center space-x-2 bg-slate-900 hover:bg-slate-800 border border-slate-800 hover:border-slate-600 text-slate-300 hover:text-white py-3 rounded-xl transition-all text-xs font-medium">
-                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                    <span>GitHub Repos</span>
-                </a>
-                </div>
-
-            </div>
-
-            <!-- Right Column: Interactive Terminal Quick Form (7 Cols) -->
-            <div class="lg:col-span-7 bg-slate-900/80 border border-slate-800 rounded-2xl overflow-hidden shadow-2xl">
-                
-                <!-- Terminal Header Bar -->
-                <div class="bg-slate-900 border-b border-slate-800 px-4 py-3 flex items-center justify-between">
-                <div class="flex items-center space-x-2">
-                    <span class="w-3 h-3 rounded-full bg-red-500/80 inline-block"></span>
-                    <span class="w-3 h-3 rounded-full bg-yellow-500/80 inline-block"></span>
-                    <span class="w-3 h-3 rounded-full bg-green-500/80 inline-block"></span>
-                    <span class="text-xs font-mono text-slate-400 ml-2">send-message.sh</span>
-                </div>
-                <span class="text-xs font-mono text-cyan-400">STATUS: READY</span>
-                </div>
-
-                <!-- Interactive Form -->
-                <form action="mailto:mohanad.qasim@hotmail.com" method="post" enctype="text/plain" class="p-6 space-y-4">
-                <div>
-                    <label class="block text-xs font-mono text-slate-400 mb-1">$ YOUR_NAME</label>
-                    <input type="text" name="Sender Name" required placeholder="e.g. John Doe" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-4 py-2.5 text-sm text-white placeholder-slate-600 focus:outline-none focus:border-cyan-500 transition-colors font-mono">
-                </div>
-
-                <div>
-                    <label class="block text-xs font-mono text-slate-400 mb-1">$ YOUR_EMAIL</label>
-                    <input type="email" name="Sender Email" required placeholder="e.g. john@company.com" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-4 py-2.5 text-sm text-white placeholder-slate-600 focus:outline-none focus:border-cyan-500 transition-colors font-mono">
-                </div>
-
-                <div>
-                    <label class="block text-xs font-mono text-slate-400 mb-1">$ MESSAGE_BODY</label>
-                    <textarea name="Message" rows="4" required placeholder="Write your message here..." class="w-full bg-slate-950 border border-slate-800 rounded-lg px-4 py-2.5 text-sm text-white placeholder-slate-600 focus:outline-none focus:border-cyan-500 transition-colors font-mono resize-none"></textarea>
-                </div>
-
-                <button type="submit" class="w-full bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold py-3 px-6 rounded-lg transition-all duration-200 flex items-center justify-center space-x-2 font-mono text-sm">
-                    <span>./dispatch_message.sh</span>
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                </button>
-                </form>
-
-            </div>
-
-            </div>
-        </div>
         </section>
     </main>
 
@@ -1111,4 +1319,5 @@
         mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
     </script>
 </body>
+
 </html>
